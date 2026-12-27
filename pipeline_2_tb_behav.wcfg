@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="pipeline_2_tb_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="pipeline_2_tb" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0.000 ns"></ZoomStartTime>
+      <ZoomEndTime time="1,102.001 ns"></ZoomEndTime>
+      <Cursor1Time time="196.000 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="146"></NameColumnWidth>
+      <ValueColumnWidth column_width="131"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="9" />
+   <wvobject fp_name="/pipeline_2_tb/rs1" type="array">
+      <obj_property name="ElementShortName">rs1[3:0]</obj_property>
+      <obj_property name="ObjectShortName">rs1[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pipeline_2_tb/rs2" type="array">
+      <obj_property name="ElementShortName">rs2[3:0]</obj_property>
+      <obj_property name="ObjectShortName">rs2[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pipeline_2_tb/dr" type="array">
+      <obj_property name="ElementShortName">dr[3:0]</obj_property>
+      <obj_property name="ObjectShortName">dr[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pipeline_2_tb/func" type="array">
+      <obj_property name="ElementShortName">func[3:0]</obj_property>
+      <obj_property name="ObjectShortName">func[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pipeline_2_tb/clk1" type="logic">
+      <obj_property name="ElementShortName">clk1</obj_property>
+      <obj_property name="ObjectShortName">clk1</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pipeline_2_tb/clk2" type="logic">
+      <obj_property name="ElementShortName">clk2</obj_property>
+      <obj_property name="ObjectShortName">clk2</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pipeline_2_tb/addr" type="array">
+      <obj_property name="ElementShortName">addr[7:0]</obj_property>
+      <obj_property name="ObjectShortName">addr[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pipeline_2_tb/zout" type="array">
+      <obj_property name="ElementShortName">zout[15:0]</obj_property>
+      <obj_property name="ObjectShortName">zout[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pipeline_2_tb/k" type="array">
+      <obj_property name="ElementShortName">k[31:0]</obj_property>
+      <obj_property name="ObjectShortName">k[31:0]</obj_property>
+   </wvobject>
+</wave_config>
